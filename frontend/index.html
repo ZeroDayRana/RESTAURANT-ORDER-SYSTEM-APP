@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Order System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+
+        <!-- Title -->
+        <h2 class="text-center mb-4">Restaurant Order System</h2>
+
+        <!-- Order Form Card -->
+        <div class="card shadow-sm mb-5">
+            <div class="card-body">
+                <form id="userForm">
+                    <div class="row g-3 align-items-end">
+                        
+                        <div class="col-md-4">
+                            <label class="form-label">Enter Price</label>
+                            <input type="number" id="price" name="price" class="form-control" placeholder="e.g. 200">
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Enter Dish</label>
+                            <input type="text" id="dish" name="dish" class="form-control" placeholder="e.g. Pizza">
+                        </div>
+
+                        <div class="col-md-3">
+                            <label class="form-label">Choose Table</label>
+                            <select id="tableNos" name="tableNos" class="form-select">
+                                <option selected disabled>Select Table</option>
+                                <option value="1">Table 1</option>
+                                <option value="2">Table 2</option>
+                                <option value="3">Table 3</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-1">
+                            <button type="submit" class="btn btn-primary w-100">
+                                Add
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Orders Section -->
+        <h3 class="mb-4">Orders</h3>
+
+        <div class="row">
+
+            <!-- Table 1 -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-center">Table 1</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-dark text-center">
+                            <tr>
+                                <th>Dish</th>
+                                <th>Price</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table1Order" class="text-center">
+                           
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Table 2 -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-center">Table 2</h5>
+                <table class="table table-bordered">
+                    <thead class="table-dark text-center">
+                        <tr>
+                            <th>Dish</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table2Order" class="text-center">
+                        
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Table 3 -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-center">Table 3</h5>
+                <table class="table table-bordered">
+                    <thead class="table-dark text-center">
+                        <tr>
+                            <th>Dish</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table3Order" class="text-center">
+                        
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../node_modules/axios/dist/axios.min.js"></script>
+    <script src="index.js"></script>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
